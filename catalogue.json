@@ -1,0 +1,541 @@
+{
+ "format": 1,
+ "written": "2026-11-29T20:00:16.927Z",
+ "items": [
+  {
+   "id": "lite",
+   "kind": "edition",
+   "name": "Auriel Basic",
+   "version": "2.24",
+   "about": "The Hall and the daily note: your day, your journal, your habits, a focus timer, Breathe, the Sky's sunrise, sunset and daylight, and the Hall's settings: your theme and a banner across the top.",
+   "free": true,
+   "shows": [
+    {
+     "title": "The Hall",
+     "words": "Your home page: the hour and the day so far, your habits and goals on the Ledger, what comes back today on the Shelves, and the settings, where you choose the theme and a banner across the top.",
+     "mark": "arch"
+    },
+    {
+     "title": "The daily note",
+     "words": "One note a day, opened on what is next: your tasks, the day's shape, and the tools beside it.",
+     "mark": "note"
+    },
+    {
+     "title": "Your journal",
+     "words": "The day written as it goes, a line at a time, each with the hour it was written.",
+     "mark": "diary"
+    },
+    {
+     "title": "Habits",
+     "words": "The habits you keep, ticked in the daily note, with how many days each has run.",
+     "pics": [
+      "https://auriel.me/img/modules/habits-lamplit-ash.jpg"
+     ],
+     "looks": {
+      "flat-equinox": "https://auriel.me/img/modules/habits-flat-equinox.jpg",
+      "flat-equinoxlight": "https://auriel.me/img/modules/habits-flat-equinoxlight.jpg",
+      "flat-fern": "https://auriel.me/img/modules/habits-flat-fern.jpg",
+      "flat-graphite": "https://auriel.me/img/modules/habits-flat-graphite.jpg",
+      "flat-hearth": "https://auriel.me/img/modules/habits-flat-hearth.jpg",
+      "flat-hearthlight": "https://auriel.me/img/modules/habits-flat-hearthlight.jpg",
+      "flat-heather": "https://auriel.me/img/modules/habits-flat-heather.jpg",
+      "flat-heatherdawn": "https://auriel.me/img/modules/habits-flat-heatherdawn.jpg",
+      "flat-indigonight": "https://auriel.me/img/modules/habits-flat-indigonight.jpg",
+      "flat-marigold": "https://auriel.me/img/modules/habits-flat-marigold.jpg",
+      "flat-nocturne": "https://auriel.me/img/modules/habits-flat-nocturne.jpg",
+      "flat-woodblock": "https://auriel.me/img/modules/habits-flat-woodblock.jpg",
+      "lamplit-ash": "https://auriel.me/img/modules/habits-lamplit-ash.jpg",
+      "lamplit-dusk": "https://auriel.me/img/modules/habits-lamplit-dusk.jpg",
+      "lamplit-forest": "https://auriel.me/img/modules/habits-lamplit-forest.jpg",
+      "lamplit-gold": "https://auriel.me/img/modules/habits-lamplit-gold.jpg",
+      "lamplit-midnight": "https://auriel.me/img/modules/habits-lamplit-midnight.jpg",
+      "lamplit-oxblood": "https://auriel.me/img/modules/habits-lamplit-oxblood.jpg",
+      "lamplit-slate": "https://auriel.me/img/modules/habits-lamplit-slate.jpg",
+      "material-baseline": "https://auriel.me/img/modules/habits-material-baseline.jpg",
+      "material-baselinedark": "https://auriel.me/img/modules/habits-material-baselinedark.jpg",
+      "material-cobalt": "https://auriel.me/img/modules/habits-material-cobalt.jpg",
+      "material-cobaltdark": "https://auriel.me/img/modules/habits-material-cobaltdark.jpg",
+      "material-ocean": "https://auriel.me/img/modules/habits-material-ocean.jpg",
+      "material-rose": "https://auriel.me/img/modules/habits-material-rose.jpg",
+      "material-sage": "https://auriel.me/img/modules/habits-material-sage.jpg",
+      "material-teal": "https://auriel.me/img/modules/habits-material-teal.jpg"
+     }
+    },
+    {
+     "title": "A focus timer",
+     "words": "Rounds of focus and rest, counted for the day, in the daily note.",
+     "pics": [
+      "https://auriel.me/img/modules/focus-lamplit-ash.jpg"
+     ],
+     "looks": {
+      "flat-equinox": "https://auriel.me/img/modules/focus-flat-equinox.jpg",
+      "flat-equinoxlight": "https://auriel.me/img/modules/focus-flat-equinoxlight.jpg",
+      "flat-fern": "https://auriel.me/img/modules/focus-flat-fern.jpg",
+      "flat-graphite": "https://auriel.me/img/modules/focus-flat-graphite.jpg",
+      "flat-hearth": "https://auriel.me/img/modules/focus-flat-hearth.jpg",
+      "flat-hearthlight": "https://auriel.me/img/modules/focus-flat-hearthlight.jpg",
+      "flat-heather": "https://auriel.me/img/modules/focus-flat-heather.jpg",
+      "flat-heatherdawn": "https://auriel.me/img/modules/focus-flat-heatherdawn.jpg",
+      "flat-indigonight": "https://auriel.me/img/modules/focus-flat-indigonight.jpg",
+      "flat-marigold": "https://auriel.me/img/modules/focus-flat-marigold.jpg",
+      "flat-nocturne": "https://auriel.me/img/modules/focus-flat-nocturne.jpg",
+      "flat-woodblock": "https://auriel.me/img/modules/focus-flat-woodblock.jpg",
+      "lamplit-ash": "https://auriel.me/img/modules/focus-lamplit-ash.jpg",
+      "lamplit-dusk": "https://auriel.me/img/modules/focus-lamplit-dusk.jpg",
+      "lamplit-forest": "https://auriel.me/img/modules/focus-lamplit-forest.jpg",
+      "lamplit-gold": "https://auriel.me/img/modules/focus-lamplit-gold.jpg",
+      "lamplit-midnight": "https://auriel.me/img/modules/focus-lamplit-midnight.jpg",
+      "lamplit-oxblood": "https://auriel.me/img/modules/focus-lamplit-oxblood.jpg",
+      "lamplit-slate": "https://auriel.me/img/modules/focus-lamplit-slate.jpg",
+      "material-baseline": "https://auriel.me/img/modules/focus-material-baseline.jpg",
+      "material-baselinedark": "https://auriel.me/img/modules/focus-material-baselinedark.jpg",
+      "material-cobalt": "https://auriel.me/img/modules/focus-material-cobalt.jpg",
+      "material-cobaltdark": "https://auriel.me/img/modules/focus-material-cobaltdark.jpg",
+      "material-ocean": "https://auriel.me/img/modules/focus-material-ocean.jpg",
+      "material-rose": "https://auriel.me/img/modules/focus-material-rose.jpg",
+      "material-sage": "https://auriel.me/img/modules/focus-material-sage.jpg",
+      "material-teal": "https://auriel.me/img/modules/focus-material-teal.jpg"
+     }
+    },
+    {
+     "title": "Breathe",
+     "words": "A paced breath to follow, in, hold and out, when you want a minute.",
+     "pics": [
+      "https://auriel.me/img/modules/breathe-lamplit-ash.jpg"
+     ],
+     "looks": {
+      "flat-equinox": "https://auriel.me/img/modules/breathe-flat-equinox.jpg",
+      "flat-equinoxlight": "https://auriel.me/img/modules/breathe-flat-equinoxlight.jpg",
+      "flat-fern": "https://auriel.me/img/modules/breathe-flat-fern.jpg",
+      "flat-graphite": "https://auriel.me/img/modules/breathe-flat-graphite.jpg",
+      "flat-hearth": "https://auriel.me/img/modules/breathe-flat-hearth.jpg",
+      "flat-hearthlight": "https://auriel.me/img/modules/breathe-flat-hearthlight.jpg",
+      "flat-heather": "https://auriel.me/img/modules/breathe-flat-heather.jpg",
+      "flat-heatherdawn": "https://auriel.me/img/modules/breathe-flat-heatherdawn.jpg",
+      "flat-indigonight": "https://auriel.me/img/modules/breathe-flat-indigonight.jpg",
+      "flat-marigold": "https://auriel.me/img/modules/breathe-flat-marigold.jpg",
+      "flat-nocturne": "https://auriel.me/img/modules/breathe-flat-nocturne.jpg",
+      "flat-woodblock": "https://auriel.me/img/modules/breathe-flat-woodblock.jpg",
+      "lamplit-ash": "https://auriel.me/img/modules/breathe-lamplit-ash.jpg",
+      "lamplit-dusk": "https://auriel.me/img/modules/breathe-lamplit-dusk.jpg",
+      "lamplit-forest": "https://auriel.me/img/modules/breathe-lamplit-forest.jpg",
+      "lamplit-gold": "https://auriel.me/img/modules/breathe-lamplit-gold.jpg",
+      "lamplit-midnight": "https://auriel.me/img/modules/breathe-lamplit-midnight.jpg",
+      "lamplit-oxblood": "https://auriel.me/img/modules/breathe-lamplit-oxblood.jpg",
+      "lamplit-slate": "https://auriel.me/img/modules/breathe-lamplit-slate.jpg",
+      "material-baseline": "https://auriel.me/img/modules/breathe-material-baseline.jpg",
+      "material-baselinedark": "https://auriel.me/img/modules/breathe-material-baselinedark.jpg",
+      "material-cobalt": "https://auriel.me/img/modules/breathe-material-cobalt.jpg",
+      "material-cobaltdark": "https://auriel.me/img/modules/breathe-material-cobaltdark.jpg",
+      "material-ocean": "https://auriel.me/img/modules/breathe-material-ocean.jpg",
+      "material-rose": "https://auriel.me/img/modules/breathe-material-rose.jpg",
+      "material-sage": "https://auriel.me/img/modules/breathe-material-sage.jpg",
+      "material-teal": "https://auriel.me/img/modules/breathe-material-teal.jpg"
+     }
+    },
+    {
+     "title": "The Sky",
+     "words": "Today's sunrise and sunset where you are, and how much daylight is left.",
+     "pics": [
+      "https://auriel.me/img/modules/sky-lamplit-ash.jpg"
+     ],
+     "looks": {
+      "flat-equinox": "https://auriel.me/img/modules/sky-flat-equinox.jpg",
+      "flat-equinoxlight": "https://auriel.me/img/modules/sky-flat-equinoxlight.jpg",
+      "flat-fern": "https://auriel.me/img/modules/sky-flat-fern.jpg",
+      "flat-graphite": "https://auriel.me/img/modules/sky-flat-graphite.jpg",
+      "flat-hearth": "https://auriel.me/img/modules/sky-flat-hearth.jpg",
+      "flat-hearthlight": "https://auriel.me/img/modules/sky-flat-hearthlight.jpg",
+      "flat-heather": "https://auriel.me/img/modules/sky-flat-heather.jpg",
+      "flat-heatherdawn": "https://auriel.me/img/modules/sky-flat-heatherdawn.jpg",
+      "flat-indigonight": "https://auriel.me/img/modules/sky-flat-indigonight.jpg",
+      "flat-marigold": "https://auriel.me/img/modules/sky-flat-marigold.jpg",
+      "flat-nocturne": "https://auriel.me/img/modules/sky-flat-nocturne.jpg",
+      "flat-woodblock": "https://auriel.me/img/modules/sky-flat-woodblock.jpg",
+      "lamplit-ash": "https://auriel.me/img/modules/sky-lamplit-ash.jpg",
+      "lamplit-dusk": "https://auriel.me/img/modules/sky-lamplit-dusk.jpg",
+      "lamplit-forest": "https://auriel.me/img/modules/sky-lamplit-forest.jpg",
+      "lamplit-gold": "https://auriel.me/img/modules/sky-lamplit-gold.jpg",
+      "lamplit-midnight": "https://auriel.me/img/modules/sky-lamplit-midnight.jpg",
+      "lamplit-oxblood": "https://auriel.me/img/modules/sky-lamplit-oxblood.jpg",
+      "lamplit-slate": "https://auriel.me/img/modules/sky-lamplit-slate.jpg",
+      "material-baseline": "https://auriel.me/img/modules/sky-material-baseline.jpg",
+      "material-baselinedark": "https://auriel.me/img/modules/sky-material-baselinedark.jpg",
+      "material-cobalt": "https://auriel.me/img/modules/sky-material-cobalt.jpg",
+      "material-cobaltdark": "https://auriel.me/img/modules/sky-material-cobaltdark.jpg",
+      "material-ocean": "https://auriel.me/img/modules/sky-material-ocean.jpg",
+      "material-rose": "https://auriel.me/img/modules/sky-material-rose.jpg",
+      "material-sage": "https://auriel.me/img/modules/sky-material-sage.jpg",
+      "material-teal": "https://auriel.me/img/modules/sky-material-teal.jpg"
+     }
+    }
+   ],
+   "includes": [
+    "lamplit"
+   ],
+   "packs": [],
+   "date": "2026-11-29",
+   "first": "2026-11-06"
+  },
+  {
+   "id": "core",
+   "kind": "edition",
+   "name": "Auriel Plus",
+   "version": "2.24",
+   "about": "Everything in Basic, with your films, Trends over weeks, months and a year, a review written as a note, your own morning questions, goals your notes measure, backgrounds that change, music for each style, a Hall you arrange, and three themes. Paid once, with its updates for good. The add-ons and the other themes need it.",
+   "price": "£12",
+   "after": "£18 after the beta",
+   "offer": "Beta · £6 off",
+   "shop": {
+    "url": "https://buy.polar.sh/polar_cl_Qz1xix4gnwUWG8b9vhPwr7p3qCepdrBENxeSv0TZcyu",
+    "polar": [
+     "02561e9b-06ed-43c3-8579-2d022cc0b6e1"
+    ]
+   },
+   "points": [
+    "Everything in Basic",
+    "Your films, each a note of its own",
+    "Trends: what your notes recorded over weeks, months and a year",
+    "A review of your week, month or year, written as a note",
+    "Your own morning questions, and goals your notes measure",
+    "Backgrounds that change, music for each style, a Hall you arrange"
+   ],
+   "pics": [
+    "https://auriel.me/img/p03-lamplit-forest-hall.jpg",
+    "https://auriel.me/img/p04-flat-heather-hall.jpg",
+    "https://auriel.me/img/p08-material-cobalt-hall.jpg"
+   ],
+   "shows": [
+    {
+     "title": "Your films",
+     "words": "Every film a note of its own: what you thought of it, when you watched it, what is queued. The Hall's Media tab picks one for tonight and shows what you are watching and your year in films.",
+     "mark": "reel",
+     "pics": [
+      "https://auriel.me/img/app/a04-flat-equinox-films.jpg"
+     ],
+     "looks": {
+      "flat-equinox": "https://auriel.me/img/app/a04-flat-equinox-films.jpg",
+      "flat-equinoxlight": "https://auriel.me/img/app/a04-flat-equinoxlight-films.jpg",
+      "flat-fern": "https://auriel.me/img/app/a04-flat-fern-films.jpg",
+      "flat-graphite": "https://auriel.me/img/app/a04-flat-graphite-films.jpg",
+      "flat-hearth": "https://auriel.me/img/app/a04-flat-hearth-films.jpg",
+      "flat-hearthlight": "https://auriel.me/img/app/a04-flat-hearthlight-films.jpg",
+      "flat-heather": "https://auriel.me/img/app/a04-flat-heather-films.jpg",
+      "flat-heatherdawn": "https://auriel.me/img/app/a04-flat-heatherdawn-films.jpg",
+      "flat-indigonight": "https://auriel.me/img/app/a04-flat-indigonight-films.jpg",
+      "flat-marigold": "https://auriel.me/img/app/a04-flat-marigold-films.jpg",
+      "flat-nocturne": "https://auriel.me/img/app/a04-flat-nocturne-films.jpg",
+      "flat-woodblock": "https://auriel.me/img/app/a04-flat-woodblock-films.jpg",
+      "lamplit-midnight": "https://auriel.me/img/app/a04-lamplit-midnight-films.jpg",
+      "lamplit-slate": "https://auriel.me/img/app/a04-lamplit-slate-films.jpg",
+      "material-baseline": "https://auriel.me/img/app/a04-material-baseline-films.jpg",
+      "material-baselinedark": "https://auriel.me/img/app/a04-material-baselinedark-films.jpg",
+      "material-cobalt": "https://auriel.me/img/app/a04-material-cobalt-films.jpg",
+      "material-cobaltdark": "https://auriel.me/img/app/a04-material-cobaltdark-films.jpg",
+      "material-ocean": "https://auriel.me/img/app/a04-material-ocean-films.jpg",
+      "material-rose": "https://auriel.me/img/app/a04-material-rose-films.jpg",
+      "material-sage": "https://auriel.me/img/app/a04-material-sage-films.jpg",
+      "material-teal": "https://auriel.me/img/app/a04-material-teal-films.jpg"
+     }
+    },
+    {
+     "title": "Trends",
+     "words": "A page of the Hall that reads back what your daily notes recorded: weight, sleep, energy and mood, waking, focus and habits over two weeks, three months or a year, set against the span before. Any number your notes keep is drawn beside them.",
+     "mark": "graph",
+     "pics": [
+      "https://auriel.me/img/app/a07-flat-equinox-trends.jpg"
+     ],
+     "looks": {
+      "flat-equinox": "https://auriel.me/img/app/a07-flat-equinox-trends.jpg",
+      "flat-equinoxlight": "https://auriel.me/img/app/a07-flat-equinoxlight-trends.jpg",
+      "flat-fern": "https://auriel.me/img/app/a07-flat-fern-trends.jpg",
+      "flat-graphite": "https://auriel.me/img/app/a07-flat-graphite-trends.jpg",
+      "flat-hearth": "https://auriel.me/img/app/a07-flat-hearth-trends.jpg",
+      "flat-hearthlight": "https://auriel.me/img/app/a07-flat-hearthlight-trends.jpg",
+      "flat-heather": "https://auriel.me/img/app/a07-flat-heather-trends.jpg",
+      "flat-heatherdawn": "https://auriel.me/img/app/a07-flat-heatherdawn-trends.jpg",
+      "flat-indigonight": "https://auriel.me/img/app/a07-flat-indigonight-trends.jpg",
+      "flat-marigold": "https://auriel.me/img/app/a07-flat-marigold-trends.jpg",
+      "flat-nocturne": "https://auriel.me/img/app/a07-flat-nocturne-trends.jpg",
+      "flat-woodblock": "https://auriel.me/img/app/a07-flat-woodblock-trends.jpg",
+      "lamplit-ash": "https://auriel.me/img/app/a07-lamplit-ash-trends.jpg",
+      "lamplit-midnight": "https://auriel.me/img/app/a07-lamplit-midnight-trends.jpg",
+      "lamplit-slate": "https://auriel.me/img/app/a07-lamplit-slate-trends.jpg",
+      "material-baseline": "https://auriel.me/img/app/a07-material-baseline-trends.jpg",
+      "material-baselinedark": "https://auriel.me/img/app/a07-material-baselinedark-trends.jpg",
+      "material-cobalt": "https://auriel.me/img/app/a07-material-cobalt-trends.jpg",
+      "material-cobaltdark": "https://auriel.me/img/app/a07-material-cobaltdark-trends.jpg",
+      "material-ocean": "https://auriel.me/img/app/a07-material-ocean-trends.jpg",
+      "material-rose": "https://auriel.me/img/app/a07-material-rose-trends.jpg",
+      "material-sage": "https://auriel.me/img/app/a07-material-sage-trends.jpg",
+      "material-teal": "https://auriel.me/img/app/a07-material-teal-trends.jpg"
+     }
+    },
+    {
+     "title": "The habits' year, and a review",
+     "words": "Each habit across twelve months with its longest run, and a week, a month or a year read back and written down as a note, with the lines you starred. A month exports as one clean page.",
+     "mark": "diary"
+    },
+    {
+     "title": "Your morning, your goals",
+     "words": "Questions of your own asked after the mood, each answer written to the day's properties. Goals on the Compass measured by a number your notes keep. On this day: a month, a year and two years ago.",
+     "mark": "sunrise"
+    },
+    {
+     "title": "A picture behind the Hall",
+     "words": "A picture or a video of your own behind the whole Hall, softened as much as you like: one picture, one for each part of the day, or a new one each day from a folder.",
+     "mark": "image"
+    },
+    {
+     "title": "A Hall you arrange",
+     "words": "Each room's plates in the order you want, wider or narrower, or hidden. Each style plays its own music, faded across when you change.",
+     "mark": "drag"
+    },
+    {
+     "title": "Flat and Material",
+     "words": "Two more themes beside Lamplit, each with every palette. Every view changes at once.",
+     "pics": [
+      "https://auriel.me/img/p04-flat-heather-hall.jpg",
+      "https://auriel.me/img/p08-material-cobalt-hall.jpg"
+     ]
+    }
+   ],
+   "includes": [
+    "flat",
+    "lamplit",
+    "material"
+   ],
+   "packs": [
+    "media"
+   ],
+   "date": "2026-11-29",
+   "first": "2026-11-06"
+  },
+  {
+   "id": "nutrition",
+   "kind": "addon",
+   "name": "Nutrition",
+   "requires": {
+    "core": "^2.1"
+   },
+   "about": "A meal plan you build: your foods, your meals, the cycle, and what each day covers. A year of updates from the day you buy it, then the version you have is yours to keep. Needs Plus.",
+   "price": "£14",
+   "later": "being made, with no date promised",
+   "updates": 12,
+   "mark": "plate",
+   "shows": [
+    {
+     "title": "Your foods and your meals",
+     "words": "Each food a note with its figures, and the meals you build from them.",
+     "mark": "plate"
+    },
+    {
+     "title": "The cycle",
+     "words": "The days you eat in turn, each meal placed in its slot.",
+     "mark": "list"
+    },
+    {
+     "title": "What each day covers",
+     "words": "Every nutrient a day brings, against the targets you set.",
+     "mark": "graph"
+    }
+   ]
+  },
+  {
+   "id": "gym",
+   "kind": "addon",
+   "name": "Gym",
+   "requires": {
+    "core": "^2.1"
+   },
+   "about": "Your programme, its sessions and your lifts, with the day's session in the daily note. A year of updates from the day you buy it, then the version you have is yours to keep. Needs Plus.",
+   "price": "£6",
+   "later": "being made, with no date promised",
+   "updates": 12,
+   "mark": "dumbbell",
+   "shows": [
+    {
+     "title": "Your programme",
+     "words": "Its sessions and your lifts, kept as notes.",
+     "mark": "dumbbell"
+    },
+    {
+     "title": "The day's session",
+     "words": "What to lift today, in the daily note where you write the day.",
+     "mark": "note"
+    }
+   ]
+  },
+  {
+   "id": "courses",
+   "kind": "addon",
+   "name": "Courses",
+   "requires": {
+    "core": "^2.1"
+   },
+   "about": "Your courses and their lessons, and where you are in each. Sold in Media. A year of updates from the day you buy it, then the version you have is yours to keep. Needs Plus.",
+   "price": "",
+   "later": "in Media, being made",
+   "updates": 12,
+   "mark": "cap",
+   "shows": [
+    {
+     "title": "Your courses",
+     "words": "Each course and its lessons, and where you are in each.",
+     "mark": "cap"
+    }
+   ]
+  },
+  {
+   "id": "shows",
+   "kind": "addon",
+   "name": "Shows",
+   "requires": {
+    "core": "^2.1"
+   },
+   "about": "Shows, and the shelf, the crate and the console: the episode you are on, the books you are reading, the album on the turntable, the games in play, and a card for each on the Hall's Media tab. Sold in Media. A year of updates from the day you buy it, then the version you have is yours to keep. Needs Plus.",
+   "price": "",
+   "later": "in Media, being made",
+   "updates": 12,
+   "mark": "screen",
+   "shows": [
+    {
+     "title": "Shows",
+     "words": "The shows you watch and the episode you are on.",
+     "mark": "screen"
+    },
+    {
+     "title": "Books, albums and games",
+     "words": "The books you are reading, the album on the turntable and the games in play.",
+     "mark": "book"
+    },
+    {
+     "title": "A card each on the Media tab",
+     "words": "Beside your films, on the Hall's Media tab.",
+     "mark": "cards"
+    }
+   ]
+  },
+  {
+   "id": "flat",
+   "kind": "theme",
+   "name": "Flat",
+   "version": "1.5",
+   "about": "",
+   "price": "",
+   "pics": [
+    "https://auriel.me/img/p04-flat-heather-hall.jpg",
+    "https://auriel.me/img/p33-flat-heatherdawn-hall.jpg",
+    "https://auriel.me/img/p35-flat-indigonight-hall.jpg"
+   ],
+   "date": "2026-11-29",
+   "first": "2026-11-06"
+  },
+  {
+   "id": "lamplit",
+   "kind": "theme",
+   "name": "Lamplit",
+   "version": "1.3",
+   "about": "",
+   "price": "",
+   "pics": [
+    "https://auriel.me/img/p03-lamplit-forest-hall.jpg",
+    "https://auriel.me/img/p20-lamplit-gold-hall.jpg",
+    "https://auriel.me/img/p22-lamplit-oxblood-hall.jpg"
+   ],
+   "date": "2026-11-23",
+   "first": "2026-11-06"
+  },
+  {
+   "id": "material",
+   "kind": "theme",
+   "name": "Material",
+   "version": "1.5",
+   "about": "",
+   "price": "",
+   "pics": [
+    "https://auriel.me/img/p08-material-cobalt-hall.jpg",
+    "https://auriel.me/img/p54-material-cobaltdark-hall.jpg",
+    "https://auriel.me/img/p56-material-baseline-hall.jpg"
+   ],
+   "date": "2026-11-29",
+   "first": "2026-11-06"
+  },
+  {
+   "id": "media-suite",
+   "kind": "bundle",
+   "name": "Media Suite",
+   "items": [
+    "shows",
+    "courses"
+   ],
+   "about": "Everything beside the films, which Plus has: shows, books, albums, games and courses, each a card on the Hall's Media tab beside your films, as each is ready. Paid once, with a year of updates: every Media view released in that year, then the versions you have are yours to keep. Needs Plus.",
+   "price": "£20",
+   "later": "being made, with no date promised",
+   "updates": 12,
+   "mark": "reel"
+  },
+  {
+   "id": "themes-pass",
+   "kind": "bundle",
+   "name": "Themes Pass",
+   "items": [
+    "*theme"
+   ],
+   "yearly": true,
+   "about": "Every theme out while it runs, each with its palettes. It sits on top of Plus, which it needs and which you buy once. Billed every year until you cancel; what you install while it runs keeps working where it is.",
+   "price": "£20",
+   "later": "when the first themes beyond those in Plus are out"
+  },
+  {
+   "id": "plus-pass",
+   "kind": "bundle",
+   "name": "Add-ons Pass",
+   "items": [
+    "*addon"
+   ],
+   "yearly": true,
+   "about": "Every add-on out while it runs, with every update. It sits on top of Plus, which it needs and which you buy once. Billed every year until you cancel; what you install while it runs keeps working where it is.",
+   "price": "£30",
+   "later": "when the first add-on is out"
+  },
+  {
+   "id": "yearly",
+   "kind": "bundle",
+   "name": "Complete Pass",
+   "items": [
+    "*theme",
+    "*addon"
+   ],
+   "yearly": true,
+   "about": "Every add-on and every theme out while it runs, with every update. It sits on top of Plus, which it needs and which you buy once. Billed every year until you cancel; what you install while it runs keeps working where it is.",
+   "price": "£45",
+   "later": "when the first add-on is out"
+  },
+  {
+   "id": "lifetime",
+   "kind": "bundle",
+   "name": "Lifetime",
+   "items": [
+    "*theme",
+    "*addon"
+   ],
+   "about": "Every add-on and every theme, now and as they are released for as long as Auriel is made, with every update, for one payment. It sits on top of Plus, which it needs and which you buy once. It goes on sale once there is something in it beyond Plus; all it will hold is planned, not promised.",
+   "price": "£55",
+   "after": "£180 after the beta",
+   "offer": "Beta · £125 off",
+   "shop": {
+    "url": "https://buy.polar.sh/polar_cl_1TK0yHtyB49k8zE8FkhcoY5n2J4rTvQKL73tf39DHTT",
+    "polar": [
+     "4937e2b3-eef9-40d6-b250-fb11fec39d7d"
+    ]
+   },
+   "later": "when there is something in it beyond Plus",
+   "pics": [
+    "https://auriel.me/img/p01-lamplit-oxblood-ledger.jpg",
+    "https://auriel.me/img/p06-flat-hearthlight-ledger.jpg",
+    "https://auriel.me/img/p09-material-cobaltdark-shelves.jpg"
+   ]
+  }
+ ]
+}
